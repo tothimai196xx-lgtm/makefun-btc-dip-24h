@@ -1,5 +1,9 @@
 # BTC Dip-Buy Bot — btc-race-24h-20261201-1800
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/tothimai196xx-lgtm/makefun-btc-dip-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/tothimai196xx-lgtm/makefun-btc-dip-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A mean-reversion bot that trades Coinbase Wrapped BTC (cbBTC) on 1-minute
 bars for the make.fun 24-hour BTC race. Long only, $1,000 paper start.
 
